@@ -1,4 +1,4 @@
-const CACHE = 'tonghap-calc-purple-v7.5';
+const CACHE = 'tonghap-calc-purple-v7.6';
 self.addEventListener('install', e => {
   self.skipWaiting();
 });
